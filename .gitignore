@@ -1,0 +1,20 @@
+# Compiled object files and libraries
+*.o
+*.a
+*.so
+
+# Build directories
+build/
+objs/
+obj/
+bin/
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
